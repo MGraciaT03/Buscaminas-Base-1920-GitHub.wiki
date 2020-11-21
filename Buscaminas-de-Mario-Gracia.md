@@ -3,11 +3,11 @@
 
 **Curso:** 2ºDAM 2020-2021
 
-
+![](https://raw.githubusercontent.com/MGraciaT03/Buscaminas-Base-1920-GitHub/master/Buscaminas%20Mario.jpg)
 
 * [Manual de Usuario](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
-* Manual de Instrucciones
-* Mejoras al Buscaminas
+* [Manual de Instrucciones](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
+* [Mejoras propuestas](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
 
 
 
