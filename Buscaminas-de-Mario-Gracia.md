@@ -8,7 +8,7 @@
 * [Manual de Usuario](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
 * [Manual de Instrucciones](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
 * [Mejoras propuestas](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
-
+* [Pagina Web del Autor](https://github.com/MGraciaT03)
 
 
 
