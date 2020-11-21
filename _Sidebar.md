@@ -1,0 +1,5 @@
+![](https://lh3.googleusercontent.com/proxy/KTqmm-DxAE5w4llKJ_P8vFDwQUk6rF2aWDBsK2y_ZrKqkIf9HOncavJgUn1Z1p-CRWf77eAFjZWAMtzLjOZQhB9GQOMCMOq5XcBLvezkugXfwQ)
+* [Manual de Usuario](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
+* [Manual de Instrucciones](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
+* [Mejoras propuestas](https://github.com/MGraciaT03/Buscaminas-Base-1920-GitHub.wiki.git)
+* [Pagina Web del Autor](https://github.com/MGraciaT03)
